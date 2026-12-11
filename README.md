@@ -24,6 +24,8 @@ python -m pip install -r requirements.txt
 python main.py
 ```
 
+The service binds only to `127.0.0.1:8000`. Open `http://127.0.0.1:8000/docs` to try the endpoints.
+
 POST `{"url":"https://example.com"}` to `http://127.0.0.1:8000/shorten`, then visit the returned `/r/{code}` URL.
 
 ## How it works
@@ -33,8 +35,10 @@ Codes are generated with cryptographic randomness and stored with their destinat
 ## Project structure
 
 ```text
-main.py
-tests/
+09-url-shortener/
+├── main.py
+└── tests/
+    └── test_shortener.py
 ```
 
 ## Running the tests
